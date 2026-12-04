@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0066-plus-one) |
+| [0202-happy-number](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0202-happy-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0001-two-sum) |
+| [0202-happy-number](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0771-jewels-and-stones](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0771-jewels-and-stones) |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0202-happy-number](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Enumeration
@@ -102,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0136-single-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
