@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Quicksort
 |  |
@@ -137,4 +139,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
