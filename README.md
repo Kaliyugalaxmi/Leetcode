@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0454-4sum-ii](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0454-4sum-ii) |
 | [0485-max-consecutive-ones](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0485-max-consecutive-ones) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [1603-design-parking-system](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1603-design-parking-system) |
 ## Simulation
 |  |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1732-find-the-highest-altitude) |
 ## Divide and Conquer
