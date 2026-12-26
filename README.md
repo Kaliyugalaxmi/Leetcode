@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/0645-set-mismatch) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
+| [3842-toggle-light-bulbs](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/1603-design-parking-system) |
+| [3842-toggle-light-bulbs](https://github.com/Kaliyugalaxmi/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
