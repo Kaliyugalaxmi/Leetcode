@@ -9,11 +9,11 @@ class Solution {
             }
             else if(sum<target){
                 left++;
-                sum=0;
+                
             }
             else{
                 right--;
-                sum=0;
+                
             }
         }
         return new int[]{-1, -1};
